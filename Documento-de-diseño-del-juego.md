@@ -33,8 +33,12 @@ Las proporciones y formas de los vehículos pueden dibujarse tomando como refere
 
 ## Controles
 
+[[Images/controles-simplificados.png]]
+
 Controles simplificados de conducción. El cambio manual de marchas es opcional, pero podría plantearse como obligatorio en una clase de vehículos concreta o en los modos de dificultad alta.
 
 Los controles funcionan desde el punto de vista del vehículo (o desde el punto de vista del piloto imaginario que se encuentra en su interior), con independencia de la posición y rotación que tenga el vehículo sobre la pantalla.
+
+[[Images/control-coche.png]]
 
 Los usuarios pueden definir los controles a su gusto. Estará soportado el control por teclado, con gamepad o joystick. Cuando se utiliza un gamepad o joystick, si el controlador es analógico, el juego debe soportar el control analógico de la aceleración, freno y dirección.
