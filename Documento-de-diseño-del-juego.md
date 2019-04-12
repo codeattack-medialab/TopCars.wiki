@@ -20,3 +20,21 @@ Carreras de vehículos con vista aérea _top-down_, y física relativamente real
 **Absolute Drift**: Juego centrado en _drifting_, de estilo visual minimalista, mecánica de derrapes contínuos y competición por puntuación.
 
 * [Absolute Drift](https://www.youtube.com/watch?v=Q8Uu4LstMF4) (Youtube). Juego de 2015.
+
+## Plataformas soportadas
+
+PC (Linux y Windows).
+
+El concepto y la mecánica de juego se adapta bien a plataformas móviles, aunque no están incluidas en la versión descrita en este documento. Podrían realizarse en una versión posterior. Para mantener abierta esta posibilidad, evitaremos introducir mecánicas o elementos que no se puedan adaptar fácilmente a una pantalla táctil.
+
+## Diseño de vehículos
+
+Las proporciones y formas de los vehículos pueden dibujarse tomando como referencia fotografías aéreas de vehículos reales, pero no deben ser copias exactas. Es importante que sean vehículos originales. Por ejemplo, pueden tener elementos que recuerden a coches deportivos conocidos, pero manteniendo la originalidad de las creaciones.
+
+## Controles
+
+Controles simplificados de conducción. El cambio manual de marchas es opcional, pero podría plantearse como obligatorio en una clase de vehículos concreta o en los modos de dificultad alta.
+
+Los controles funcionan desde el punto de vista del vehículo (o desde el punto de vista del piloto imaginario que se encuentra en su interior), con independencia de la posición y rotación que tenga el vehículo sobre la pantalla.
+
+Los usuarios pueden definir los controles a su gusto. Estará soportado el control por teclado, con gamepad o joystick. Cuando se utiliza un gamepad o joystick, si el controlador es analógico, el juego debe soportar el control analógico de la aceleración, freno y dirección.
