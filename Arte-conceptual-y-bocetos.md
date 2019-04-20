@@ -14,4 +14,4 @@ Componer los circuitos con fotografías de objetos reales resultó ser un métod
 
 En este segundo prototipo había luz en los coches, y los circuitos tenían delimitadas las áreas para que se pudieran producir sombras dinámicamente en los objetos. Aunque seguía sin haber colisiones, y el control era prácticamente el mismo que en las primeras pruebas.
 
-Después de este punto, el juego quedó archivado durante mucho tiempo. Se hicieron otros proyectos durante ese tiempo, hasta que volvió a retomarse como uno de los proyectos de Zero Exp. Esta vez, pusimos especial interés en la física y el manejo de los vehículos.
+Después de este punto, el juego quedó archivado durante mucho tiempo. Se hicieron otros proyectos hasta que volvió a retomarse como una de las ideas de juegos de Zero Exp. Esta vez, pusimos especial interés en la física y el manejo de los vehículos.
