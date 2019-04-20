@@ -33,6 +33,8 @@ En este juego los niveles corresponden a circuitos. Los circuitos se crearán to
 
 ## Diseño de vehículos
 
+[[Images/vehicle-design-1-preview.png]]
+
 Las proporciones y formas de los vehículos pueden dibujarse tomando como referencia fotografías aéreas de vehículos reales, pero no deben ser copias exactas. Es importante que sean vehículos originales. Por ejemplo, pueden tener elementos que recuerden a coches deportivos conocidos, pero manteniendo la originalidad de las creaciones.
 
 ## Controles
@@ -46,3 +48,12 @@ Los controles funcionan desde el punto de vista del vehículo (o desde el punto 
 [[Images/car-control.png]]
 
 Los usuarios pueden definir los controles a su gusto. Estará soportado el control por teclado, con gamepad o joystick. Cuando se utiliza un gamepad o joystick, si el controlador es analógico, el juego debe soportar el control analógico de la aceleración, freno y dirección.
+
+## Sonido
+
+Necesitamos los siguientes efectos de sonido:
+
+* Vehículos: Motor, derrape de ruedas, caja de cambios...
+* Golpes y colisiones.
+* Sonidos del interfaz de usuario.
+* Voces y comentarios: _Ready Go! Select vehicle, You won the race_...
