@@ -27,6 +27,10 @@ PC (Linux y Windows).
 
 El concepto y la mecánica de juego se adapta bien a plataformas móviles, aunque no están incluidas en la versión descrita en este documento. Podrían realizarse en una versión posterior. Para mantener abierta esta posibilidad, evitaremos introducir mecánicas o elementos que no se puedan adaptar fácilmente a una pantalla táctil.
 
+## Diseño de niveles
+
+En este juego los niveles corresponden a circuitos. Los circuitos se crearán tomando como base localizaciones urbanas reales, tales como: calles del centro de la ciudad de Madrid, circuito en los jardines del palacio de Versalles, circuito alrededor del coliseo de Roma, calles de San Francisco, calles de la zona comercial de Tokio...
+
 ## Diseño de vehículos
 
 Las proporciones y formas de los vehículos pueden dibujarse tomando como referencia fotografías aéreas de vehículos reales, pero no deben ser copias exactas. Es importante que sean vehículos originales. Por ejemplo, pueden tener elementos que recuerden a coches deportivos conocidos, pero manteniendo la originalidad de las creaciones.
