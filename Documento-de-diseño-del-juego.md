@@ -48,3 +48,12 @@ Los controles funcionan desde el punto de vista del vehículo (o desde el punto 
 [[Images/car-control.png]]
 
 Los usuarios pueden definir los controles a su gusto. Estará soportado el control por teclado, con gamepad o joystick. Cuando se utiliza un gamepad o joystick, si el controlador es analógico, el juego debe soportar el control analógico de la aceleración, freno y dirección.
+
+## Sonido
+
+Necesitamos los siguientes efectos de sonido:
+
+* Vehículos: Motor, derrape de ruedas, caja de cambios...
+* Golpes y colisiones.
+* Sonidos del interfaz de usuario.
+* Voces y comentarios: _Ready Go! Select vehicle, You won the race_...
