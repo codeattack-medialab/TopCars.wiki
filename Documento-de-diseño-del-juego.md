@@ -33,6 +33,8 @@ En este juego los niveles corresponden a circuitos. Los circuitos se crearán to
 
 ## Diseño de vehículos
 
+[[Images/vehicle-design-1-preview.png]]
+
 Las proporciones y formas de los vehículos pueden dibujarse tomando como referencia fotografías aéreas de vehículos reales, pero no deben ser copias exactas. Es importante que sean vehículos originales. Por ejemplo, pueden tener elementos que recuerden a coches deportivos conocidos, pero manteniendo la originalidad de las creaciones.
 
 ## Controles
