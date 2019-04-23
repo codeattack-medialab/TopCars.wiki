@@ -1,4 +1,4 @@
-# Arte conceptual y bocetos
+# Prototipos y arte conceptual
 
 [[Images/concept-track-1-preview.png]]
 
